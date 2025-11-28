@@ -7,18 +7,11 @@
 
 import UIKit
 
-class ShopCell: UIViewController{
+class ShopCell: UITableViewCell {
 
-    @IBOutlet weak var logoImageView: UIView!
+    @IBOutlet weak var logoImageView: UIImageView!
     @IBOutlet weak var shopNameLabel: UILabel!
     @IBOutlet weak var favoriteButton: UIButton!
-    
-    override func viewDidLoad() {
-        super.viewDidLoad()
-
-        // Do any additional setup after loading the view.
-    }
-    
 
     /*
     // MARK: - Navigation

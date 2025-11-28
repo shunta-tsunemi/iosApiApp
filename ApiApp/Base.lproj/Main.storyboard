@@ -19,9 +19,6 @@
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                     </view>
-                    <connections>
-                        <outlet property="statusLabel" destination="YCS-8m-xdJ" id="XQv-iR-N6G"/>
-                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
@@ -72,7 +69,7 @@
                                                         <imageReference key="image" image="star" catalog="system" renderingMode="original"/>
                                                     </state>
                                                     <connections>
-                                                        <action selector="tapFavoriteButton:" destination="PDF-t2-4Lz" eventType="touchUpInside" id="VEF-Ey-ZGH"/>
+                                                        <action selector="tapFavoriteButton:" destination="PDF-t2-4Lz" eventType="touchUpInside" id="3vI-I7-nVu"/>
                                                     </connections>
                                                 </button>
                                             </subviews>
@@ -90,7 +87,6 @@
                                         <connections>
                                             <outlet property="favoriteButton" destination="SGA-cQ-sAH" id="WLI-0b-bxI"/>
                                             <outlet property="logoImagView" destination="GUE-b4-EXp" id="2Z5-d5-iAq"/>
-                                            <outlet property="logoImageView" destination="WkH-jP-sm8" id="F3e-6U-SfR"/>
                                             <outlet property="shopNameLabel" destination="Pxu-vN-iYs" id="wZ1-bH-oQU"/>
                                         </connections>
                                     </tableViewCell>
@@ -115,6 +111,7 @@
                         </constraints>
                     </view>
                     <connections>
+                        <outlet property="statusLabel" destination="YCS-8m-xdJ" id="dGi-eG-8y8"/>
                         <outlet property="tableView" destination="aeO-BD-XWq" id="G06-Li-dw5"/>
                     </connections>
                 </viewController>

@@ -4,7 +4,7 @@
 //
 //  Created by 常見駿太 on 2025/11/24.
 //
-
+nonisolated
 struct ApiResponse: Decodable {
     var results: Result
     struct Result: Decodable {

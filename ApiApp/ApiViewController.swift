@@ -29,7 +29,7 @@ class ApiViewController: UIViewController, UITableViewDelegate, UITableViewDataS
         let filePath = Bundle.main.path(forResource: "ApiKey", ofType:"plist" )
         let plist = NSDictionary(contentsOfFile: filePath!)!
         apiKey = plist["key"] as! String
-        
+        print("APIキー読み込み完了")
         // shopArray読み込み
         updateShopArray()
         // ここまで追加
@@ -51,12 +51,14 @@ class ApiViewController: UIViewController, UITableViewDelegate, UITableViewDataS
                 print("受信データ: \(apiResponse)")
                 self.shopArray = apiResponse.results.shop
                 self.statusLabel.text = ""
+                print("ステータスラベルクリア")
             case .failure(let error):
                 print(error)
                 self.shopArray = []
                 self.statusLabel.text = "データの取得が失敗しました"
             }
             self.tableView.reloadData()
+            print("updateShopArray終了")
         }
     }
     
@@ -74,7 +76,7 @@ class ApiViewController: UIViewController, UITableViewDelegate, UITableViewDataS
         return cell
     }
     // ここまで追加
-    
     @IBAction func tapFavoriteButton(_ sender: UIButton) {
     }
-}       
+    
+}
